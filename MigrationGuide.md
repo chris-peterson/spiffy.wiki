@@ -2,4 +2,5 @@
 
 | old semantic | new semantic | notes |
 | ---- | --- | --- |
-| `Behavior.RemoveNewlines` | `Configuration.Initialize(c => c.RemoveNewlines = true\|false)` | default behavior is the same (`false`) |
+| `Behavior` | `Configuration` | This is the new, unified configuration API.  This provides a single API regardless of what provider(s) you are using |
+| `Behavior.RemoveNewlines` | `Configuration.Initialize(c => c.RemoveNewlines = true\|false)` | Default behavior remains the same (`false`) |
